@@ -1,0 +1,4 @@
+Logos de la diapositiva "Ahora, el código" (opcional, para que funcione sin internet).
+Guarda aquí estos archivos SVG con exactamente estos nombres:
+  intellij.svg  spring-boot.svg  thymeleaf.svg  git.svg  lombok.svg
+Si no existen, la presentación los carga desde un CDN de íconos; si tampoco hay internet, muestra un monograma.
